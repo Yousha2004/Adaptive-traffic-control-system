@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# SUMO outputs (regenerated on each run)
+sumo_network/ito_delhi_summary.xml
+sumo_network/ito_delhi_tripinfo.xml
+sumo_network/ito_delhi_statistics.xml
+
+# Logs (tracked by training runs, not source control)
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

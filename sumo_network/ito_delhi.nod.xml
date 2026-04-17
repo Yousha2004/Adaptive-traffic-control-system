@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SUMO Node File for ITO Delhi Network -->
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    
+    <!-- Main ITO Junction (Center) -->
+    <node id="J0" x="1000.00" y="1000.00" type="traffic_light"/>
+    
+    <!-- North Junction (Mathura Road North) -->
+    <node id="J1" x="1000.00" y="1800.00" type="traffic_light"/>
+    
+    <!-- South Junction (Mathura Road South) -->
+    <node id="J2" x="1000.00" y="200.00" type="traffic_light"/>
+    
+    <!-- East Junction (Bahadur Shah Zafar Marg East) -->
+    <node id="J3" x="1800.00" y="1000.00" type="traffic_light"/>
+    
+    <!-- West Junction (Bahadur Shah Zafar Marg West) -->
+    <node id="J4" x="200.00" y="1000.00" type="traffic_light"/>
+    
+    <!-- Boundary Nodes (entry/exit points) -->
+    <node id="JN_boundary" x="1000.00" y="2000.00" type="priority"/>
+    <node id="JS_boundary" x="1000.00" y="0.00" type="priority"/>
+    <node id="JE_boundary" x="2000.00" y="1000.00" type="priority"/>
+    <node id="JW_boundary" x="0.00" y="1000.00" type="priority"/>
+    
+    <!-- Corner nodes for diagonal streets -->
+    <node id="JNE" x="1400.00" y="1400.00" type="priority"/>
+    <node id="JSE" x="1400.00" y="600.00" type="priority"/>
+    <node id="JSW" x="600.00" y="600.00" type="priority"/>
+    <node id="JNW" x="600.00" y="1400.00" type="priority"/>
+    
+</nodes>

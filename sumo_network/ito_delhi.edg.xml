@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SUMO Edge File for ITO Delhi Network -->
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    
+    <!-- Mathura Road (North-South arterial) -->
+    <edge id="E_S_to_Center" from="J2" to="J0" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_Center_to_N" from="J0" to="J1" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_N_to_Center" from="J1" to="J0" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_Center_to_S" from="J0" to="J2" priority="13" numLanes="3" speed="16.67"/>
+    
+    <!-- Bahadur Shah Zafar Marg (East-West arterial) -->
+    <edge id="E_W_to_Center" from="J4" to="J0" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_Center_to_E" from="J0" to="J3" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_E_to_Center" from="J3" to="J0" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_Center_to_W" from="J0" to="J4" priority="13" numLanes="3" speed="16.67"/>
+    
+    <!-- Boundary Connections - North -->
+    <edge id="E_N_to_boundary" from="J1" to="JN_boundary" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_boundary_to_N" from="JN_boundary" to="J1" priority="13" numLanes="2" speed="16.67"/>
+    
+    <!-- Boundary Connections - South -->
+    <edge id="E_S_to_boundary" from="J2" to="JS_boundary" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_boundary_to_S" from="JS_boundary" to="J2" priority="13" numLanes="2" speed="16.67"/>
+    
+    <!-- Boundary Connections - East -->
+    <edge id="E_E_to_boundary" from="J3" to="JE_boundary" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_boundary_to_E" from="JE_boundary" to="J3" priority="13" numLanes="2" speed="16.67"/>
+    
+    <!-- Boundary Connections - West -->
+    <edge id="E_W_to_boundary" from="J4" to="JW_boundary" priority="13" numLanes="3" speed="16.67"/>
+    <edge id="E_boundary_to_W" from="JW_boundary" to="J4" priority="13" numLanes="2" speed="16.67"/>
+    
+    <!-- Diagonal Cross Streets (Tilak Marg and Ring Road approaches) -->
+    <edge id="E_N_to_NE" from="J1" to="JNE" priority="11" numLanes="2" speed="13.89"/>
+    <edge id="E_NE_to_N" from="JNE" to="J1" priority="11" numLanes="2" speed="13.89"/>
+    
+    <edge id="E_S_to_SE" from="J2" to="JSE" priority="11" numLanes="2" speed="13.89"/>
+    <edge id="E_SE_to_S" from="JSE" to="J2" priority="11" numLanes="2" speed="13.89"/>
+    
+    <edge id="E_W_to_SW" from="J4" to="JSW" priority="11" numLanes="2" speed="13.89"/>
+    <edge id="E_SW_to_E" from="JSW" to="J3" priority="11" numLanes="2" speed="13.89"/>
+    
+    <edge id="E_W_to_NW" from="J4" to="JNW" priority="11" numLanes="2" speed="13.89"/>
+    <edge id="E_NW_to_W" from="JNW" to="J4" priority="11" numLanes="2" speed="13.89"/>
+    
+</edges>

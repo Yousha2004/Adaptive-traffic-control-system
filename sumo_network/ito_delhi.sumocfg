@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SUMO Configuration File for ITO Delhi Network Simulation -->
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="ito_delhi.net.xml"/>
+        <route-files value="ito_delhi.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+        <max-depart-delay value="900"/>
+        <routing-algorithm value="dijkstra"/>
+        <lateral-resolution value="0.8"/>
+        <ignore-route-errors value="false"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.adaptation-steps value="180"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="false"/>
+        <duration-log.statistics value="true"/>
+        <no-warnings value="false"/>
+    </report>
+
+    <emissions>
+        <device.emissions.probability value="1.0"/>
+    </emissions>
+
+    <gui_only>
+        <gui-settings-file value=""/>
+        <start value="true"/>
+        <quit-on-end value="false"/>
+        <tracker-interval value="1"/>
+    </gui_only>
+
+    <random>
+        <seed value="42"/>
+    </random>
+
+    <output>
+        <summary-output value="ito_delhi_summary.xml"/>
+        <tripinfo-output value="ito_delhi_tripinfo.xml"/>
+        <statistic-output value="ito_delhi_statistics.xml"/>
+    </output>
+
+</configuration>
